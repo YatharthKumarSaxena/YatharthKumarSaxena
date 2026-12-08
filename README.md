@@ -109,8 +109,8 @@ Language             Repos         LOC
 JavaScript              18     285,573
 TypeScript               4      47,838
 C++                     13      44,657
+Python                   9      23,813
 Java                     5      20,282
-Python                   8      18,103
 C#                       1      15,670
 CSS                      6      14,235
 Go                       1       9,550
@@ -130,7 +130,7 @@ TSX                      1         190
 CMake                    1          24
 Visual Studio Solution       1          24
 ----------------------------------------
-TOTAL                   46     483,498
+TOTAL                   47     489,208
 ```
 
 <!--END_SECTION:code_stats-->
